@@ -1,0 +1,5 @@
+Build a fresh entry for the make.fun bounty "Wi-Fi Dies, One Sentence:
+The Funny Backup Plan": one funny sentence (1-240 chars, no links, no
+account names, no personal details, no file references) spelling out
+the plan for when the Wi-Fi dies completely, written by main.py to
+/output/entry.txt.
